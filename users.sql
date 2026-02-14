@@ -1,0 +1,2 @@
+INSERT INTO public.users (id, username, password_hash, email, role, "createdAt", "updatedAt") VALUES (1, 'admin', '$2b$08$lRwWLirxd4HJZy5tb1pFPuYE9V/82hkxO7.QVhpW4b83c9B7iZiqC', 'admin@tpts.com', 'Admin', '2026-02-14 13:48:37.371000 +00:00', '2026-02-14 13:48:37.371000 +00:00');
+INSERT INTO public.users (id, username, password_hash, email, role, "createdAt", "updatedAt") VALUES (2, 'shanto', '$2b$08$3SGx6azist2mzNWeAelX5.0C3u37Lr9OJtcvJJ68x0YhM0uy4OF3.', null, 'User', '2026-02-14 14:05:54.379000 +00:00', '2026-02-14 14:05:54.379000 +00:00');
