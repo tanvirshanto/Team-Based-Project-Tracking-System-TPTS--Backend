@@ -1,0 +1,9 @@
+INSERT INTO public.teams (id, team_name, manager_id) VALUES (1, 'Alpha Team', 1);
+INSERT INTO public.teams (id, team_name, manager_id) VALUES (2, 'Beta Team', 4);
+INSERT INTO public.teams (id, team_name, manager_id) VALUES (3, 'Team Test', 3);
+INSERT INTO public.teams (id, team_name, manager_id) VALUES (4, 'Gamma Team', 29);
+INSERT INTO public.teams (id, team_name, manager_id) VALUES (5, 'Delta Team', 32);
+INSERT INTO public.teams (id, team_name, manager_id) VALUES (6, 'Omega Team', 35);
+INSERT INTO public.teams (id, team_name, manager_id) VALUES (7, 'Sigma Team', 38);
+INSERT INTO public.teams (id, team_name, manager_id) VALUES (8, 'Phoenix Team', 40);
+INSERT INTO public.teams (id, team_name, manager_id) VALUES (9, 'Bank Middleware', 38);
