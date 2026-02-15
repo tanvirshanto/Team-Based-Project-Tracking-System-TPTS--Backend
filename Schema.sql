@@ -2,6 +2,7 @@
 
 -- Cleanup existing
 DROP TABLE IF EXISTS public.assignments CASCADE;
+DROP TABLE IF EXISTS public.project_activities CASCADE;
 DROP TABLE IF EXISTS public.projects CASCADE;
 DROP TABLE IF EXISTS public.resources CASCADE;
 DROP TABLE IF EXISTS public.teams CASCADE;
@@ -61,4 +62,13 @@ CREATE TABLE public.assignments (
     project_id INTEGER NOT NULL REFERENCES public.projects(id) ON DELETE CASCADE,
     resource_id INTEGER NOT NULL REFERENCES public.resources(id) ON DELETE CASCADE,
     PRIMARY KEY (project_id, resource_id)
+);
+
+CREATE TABLE public.project_activities (
+    id SERIAL PRIMARY KEY,
+    title VARCHAR(255) NOT NULL,
+    description TEXT NOT NULL,
+    project_id INTEGER NOT NULL REFERENCES public.projects(id) ON DELETE CASCADE,
+    "createdAt" TIMESTAMP WITH TIME ZONE NOT NULL,
+    "updatedAt" TIMESTAMP WITH TIME ZONE NOT NULL
 );

@@ -16,6 +16,7 @@ const db = {
   Resource: require('./Resource')(sequelize, Sequelize),
   Project: require('./Project')(sequelize, Sequelize),
   Assignment: require('./Assignment')(sequelize, Sequelize),
+  ProjectActivity: require('./ProjectActivity')(sequelize, Sequelize),
 };
 
 // Associations
@@ -29,5 +30,8 @@ db.Assignment.belongsTo(db.Project, { foreignKey: 'project_id', onDelete: 'CASCA
 db.Assignment.belongsTo(db.Resource, { foreignKey: 'resource_id' });
 db.Project.hasMany(db.Assignment, { foreignKey: 'project_id', onDelete: 'CASCADE' });
 db.Resource.hasMany(db.Assignment, { foreignKey: 'resource_id' });
+
+db.Project.hasMany(db.ProjectActivity, { as: 'Activities', foreignKey: 'project_id', onDelete: 'CASCADE' });
+db.ProjectActivity.belongsTo(db.Project, { foreignKey: 'project_id' });
 
 module.exports = db;
